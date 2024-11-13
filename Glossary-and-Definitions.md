@@ -1,4 +1,4 @@
-Authors: Nyah Chisolm, Ben Paul, Brennan Trump, Christian Euell, Gabriella Marrotta, Hunter Hindmarsh
+**Authors:** Nyah Chisolm, Ben Paul, Brennan Trump, Christian Euell, Gabriella Marrotta, Hunter Hindmarsh
 
 **Glossary & Definitions:**
 
