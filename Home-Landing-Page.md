@@ -1,0 +1,3 @@
+**Authors:** Nyah Chisolm, Christian Euell, Hunter Hindmarsh, Ben Paul, Gabriella Marrotta, Brennan Trump
+
+FullMotion is a revolutionary physical therapy application that integrates sensor technology to address high patient demands, therapist storage, and quality care challenges. Amid a $44 billion market facing rising chronic pain cases and therapist burnout, FullMotion provides real-time, data-driven insights into patient progress, leading to more effective, tailored treatment plans. This approach not only improves patient outcomes but also reduces dependency on opioid-based pain management, aiming for a sustainable solution that eases therapist workload and enhances work quality.
