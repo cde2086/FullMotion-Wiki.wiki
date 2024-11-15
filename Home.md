@@ -37,4 +37,4 @@ FullMotion is an innovative physical therapy application that integrates advance
 
     5.9. [[History|5.9. History]]
 
-6. [[Tasks|7. Tasks]]
+6. [[Tasks|6. Tasks]]
