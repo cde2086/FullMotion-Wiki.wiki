@@ -9,32 +9,32 @@ FullMotion is an innovative physical therapy application that integrates advance
 
 # Table of Contents
 
-1. [[Home|1. Home]]
+1. [[Home|Home]]
 
 2. [[References|2. References]]
 
 3. [[Glossary & Definitions|3. Glossary and Definitions]]
 
-5. [[Process|5. Process]]
+4. [[Process|4. Process]]
 
-6. [[Interface|6. Interface#Interface]]
+5. [[Interface|5. Interface]]
 
-    6.1. [[Registration|6.1. Registration]]
+    5.1. [[Registration|5.1. Registration]]
 
-    6.2. [[Login|6.2. Login]]
+    5.2. [[Login|5.2. Login]]
 
-    6.3. [[Dashboard|6.3. Dashboard]]
+    5.3. [[Dashboard|5.3. Dashboard]]
     
-    6.4. [[Patient List|6.4. Patient List]]
+    5.4. [[Patient List|5.4. Patient List]]
 
-    6.5. [[Patient Dashboard|6.5. Patient Dashboard]]
+    5.5. [[Patient Dashboard|5.5. Patient Dashboard]]
 
-    6.6. [[Notifications|6.6. Notifications]]
+    5.6. [[Notifications|5.6. Notifications]]
     
-    6.7. [[Appointments|6.7. Appointments]]
+    5.7. [[Appointments|5.7. Appointments]]
     
-    6.8. [[Messages|6.8. Messages]]
+    5.8. [[Messages|5.8. Messages]]
 
-    6.9. [[History|6.9. History]]
+    5.9. [[History|5.9. History]]
 
-7. [[Tasks|7. Tasks]]
+6. [[Tasks|7. Tasks]]
