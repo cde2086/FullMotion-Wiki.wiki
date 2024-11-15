@@ -8,9 +8,6 @@ FullMotion is an innovative physical therapy application that integrates advance
 ---
 
 # Table of Contents
-**Authors:** Nyah Chisolm, Ben Paul, Brennan Trump, Christian Euell, Gabriella Marrotta, Hunter Hindmarsh
-
----
 
 1. [[Home|1. Home]]
 
