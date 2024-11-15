@@ -1,6 +1,29 @@
-# Home
-**Authors:** Brennan Trump
+1. [[Home|1. Home]]
 
----
+2. [[References|2. References]]
 
-FullMotion is an innovative physical therapy application that integrates advanced sensor technology to meet high patient demand, address therapist shortages, and improve the quality of care. In a $44 billion market increasingly challenged by rising chronic pain cases and therapist burnout, FullMotion delivers real-time, data-driven insights into patient progress. This allows therapists to create more effective, personalized treatment plans, improving patient outcomes while reducing reliance on opioid-based pain management. FullMotion aims to provide a sustainable solution that alleviates therapist workloads and enhances the overall quality of physical therapy.
+3. [[Glossary & Definitions|3. Glossary and Definitions]]
+
+4. [[Table of Contents|4. Table of Contents]]
+
+5. [[Process|5. Process]]
+
+6. [[Interface|6. Interface]]
+
+    6.1. [[Registration|6.1. Registration]]
+
+    6.2. [[Login|6.2. Login]]
+
+    6.3. [[Dashboard|6.3. Dashboard]]
+    
+    6.4. [[Patient List|6.4. Patient List]]
+
+    6.5. [[Notifications|6.5. Notifications]]
+    
+    6.6. [[Appointments|6.6. Appointments]]
+    
+    6.7. [[Messages|6.7. Messages]]
+
+    6.8. [[History|6.8. History]]
+
+7. [[Tasks|7. Tasks]]
