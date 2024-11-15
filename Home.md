@@ -18,9 +18,9 @@
     
     6.4. [[Patient List|6.4. Patient List]]
 
-    6.5. [[Notifications|6.6. Notifications]]
+    6.5. [[Patient Dashboard|6.7. Patient Dashboard]]
 
-    6.6. [[Patient Dashboard|6.7. Patient Dashboard]]
+    6.6. [[Notifications|6.6. Notifications]]
     
     6.7. [[Appointments|6.7. Appointments]]
     
