@@ -26,6 +26,6 @@
 
     5.9. [[History|5.9. History]]
    
-    5.10 [[Settings|5.10. Settings]]
+    5.10. [[Settings|5.10. Settings]]
 
 6. [[Tasks|6. Tasks]]
